@@ -1,5 +1,7 @@
 # RYZE Digital Stylelint Rules
 
+![Run tests workflow status](https://github.com/ryze-digital/stylelint-config-website/actions/workflows/run-tests.yml/badge.svg)
+
 ## Install
 
 ```bash
